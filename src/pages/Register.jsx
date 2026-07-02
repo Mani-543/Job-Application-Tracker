@@ -31,8 +31,8 @@ function Register() {
         <div className="min-h-screen bg-linear-to-br from-slate-950 via-indigo-950 to-slate-900 px-4 py-16 text-slate-100">
             <div className="mx-auto flex max-w-6xl flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/10 shadow-2xl backdrop-blur xl:flex-row">
                 <div className="flex-1 bg-slate-950/60 p-8 sm:p-12">
-                    <p className="sm:text-5xl font-semibold text-indigo-300">Create an account</p><br/>
-                    <h1 className="mt-4 font-semibold sm:text-2xl">Begin your next chapter with structure.</h1><br/>
+                    <p className="text-3xl sm:text-4xl md:text-5xl font-semibold text-indigo-300 mb-6">Create an account</p> <br/>              
+                         <h1 className="mt-4 font-semibold sm:text-2xl">Begin your next chapter with structure.</h1><br />
                     <p className="mt-4 max-w-xl text-lg text-slate-300">Capture roles, interviews, and follow-up notes from the first click to the final offer.</p>
                 </div>
                 <div className="flex-1 p-8 sm:p-12">
